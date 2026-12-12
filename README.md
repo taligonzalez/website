@@ -10,3 +10,31 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+# Portfolio Website
+
+## Description
+My programming, art, and writing portfolio!
+
+This website is a work in progress, but it's an aesthetically pleasing way to display all of my achievements and projects.
+
+## Installation
+- [Node.js Installation](https://nodejs.org/en/download/)
+<br>
+
+Run these commands in the terminal to run the program:
+```
+npm install         \\ or npm i
+npm run dev
+```
+
+### Technology Requirements
+- Node.js
+- VSCode or IDE of choice (VSCode recommended)
+
+## Tech Stack
+- ReactJS
+- Node.js
+- CSS
+- Procreate
