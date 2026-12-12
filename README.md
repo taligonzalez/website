@@ -5,6 +5,8 @@ My programming, art, and writing portfolio!
 
 This website is a work in progress, but it's an aesthetically pleasing way to display all of my achievements and projects.
 
+Here is the link to my portfolio: [Natalie's Portfolio](https://taligonzalez.com/)
+
 ## Installation
 - [Node.js Installation](https://nodejs.org/en/download/)
 <br>
