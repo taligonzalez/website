@@ -53,11 +53,11 @@ const Programming = () => {
             </motion.p>
             <motion.div className='span-list'>
               <motion.span>ReactJS</motion.span>
-              <motion.span>Node.js</motion.span>
               <motion.span>CSS</motion.span>
               <motion.span>PostgreSQL</motion.span>
               <motion.span>Google Cloud APIs</motion.span>
               <motion.span>Git</motion.span>
+              <motion.span>Figma</motion.span>
             </motion.div>
           </motion.div>
           <motion.div className='prog-col'>
