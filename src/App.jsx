@@ -1,4 +1,5 @@
 import "./App.css"
+import "./Prog.css"
 import Home from "./Home";
 import Programming from "./Programming";
 import Academics from "./Academics";

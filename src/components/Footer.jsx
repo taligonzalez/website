@@ -17,8 +17,6 @@ const staggerContainer = {
     },
 };
 
-
-
 export const Footer = () => {
     return(
         <motion.footer
