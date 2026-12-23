@@ -7,7 +7,7 @@ import { Routes, Route, Navigate } from "react-router";
 import { Link, Outlet } from "react-router";
 import Navbar from "./Navbar";
 import ErrorPage from "./ErrorPage";
-import Art from "./Art";
+import VisualArt from "./VisualArt";
 import Illustration from "./Illustration";
 import ConceptArt from "./ConceptArt";
 import Animation from "./Animation";
@@ -22,7 +22,7 @@ function App() {
           <Route path="/programming" element={<Programming />} />
           {/* <Route path="/academics" element={<Academics />} /> */}
           <Route path="/*" element={<ErrorPage />} />
-          <Route path="/art" element={<Art />}>
+          <Route path="/visualart" element={<VisualArt />}>
             <Route index element={<Illustration />} />
             <Route path="illustration" element={<Illustration />} />
             <Route path="conceptart" element={<ConceptArt />} />

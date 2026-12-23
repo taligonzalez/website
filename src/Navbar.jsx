@@ -57,7 +57,7 @@ export const Navbar = () => {
             whileHover={{scale: 1.1}}
             whileTap={{scale: 0.95}}
           >
-            <NavLink to="/art" className='link'>
+            <NavLink to="/visualart" className='link'>
               VISUAL ART
             </NavLink>
           </motion.li>

@@ -40,17 +40,22 @@ const Programming = () => {
       <motion.div 
         className='programming'
       >
-        <motion.h1 className='prog-header' variants={fadeInUp}
-                initial="initial"
-                whileInView="animate"
-                viewport={{once: true}}>
+        <motion.h1 
+          className='prog-header' 
+          variants={fadeInUp}
+          initial="initial"
+          whileInView="animate"
+          viewport={{once: true}}
+        >
           Programming
         </motion.h1>
 
-        <motion.h2 variants={fadeInUp}
-                initial="initial"
-                whileInView="animate"
-                viewport={{once: true}}>
+        <motion.h2 
+          variants={fadeInUp}
+          initial="initial"
+          whileInView="animate"
+          viewport={{once: true}}
+        >
           Under Construction!!
         </motion.h2>
 
