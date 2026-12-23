@@ -8,14 +8,6 @@ const fadeInUp = {
     transition: {duration: 1.2},
 };
 
-const staggerContainer = {
-    animate: {
-        transition:{
-            staggerChildren: 0.1,
-        },
-    },
-};
-
 export const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",

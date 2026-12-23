@@ -23,27 +23,48 @@ const projects = [
   }
 ];
 
+const fadeInUp = {
+    initial: { opacity: 0, y: 20 },
+    animate: { opacity: 1, y: 0, transition: { duration: 1.2 } },
+};
+
 const Programming = () => {
   return (
-    <motion.div className='programming'>
-      <motion.h1 className='prog-header'>
-        Programming
-      </motion.h1>
+    <motion.div 
+      initial={{ opacity: 0}}
+      animate={{ opacity: 1 }}
+      whileInView={{opacity: 1}}
+      viewport={{once: true}}
+      transition={{duration: 0.8, delay: 0.2}}
+    >
+      <motion.div 
+        className='programming'
+      >
+        <motion.h1 className='prog-header' variants={fadeInUp}
+                initial="initial"
+                whileInView="animate"
+                viewport={{once: true}}>
+          Programming
+        </motion.h1>
 
-      <motion.h2 className='prog-header'>
-        Under Construction!!
-      </motion.h2>
+        <motion.h2 variants={fadeInUp}
+                initial="initial"
+                whileInView="animate"
+                viewport={{once: true}}>
+          Under Construction!!
+        </motion.h2>
 
-      <motion.div className='prog-list'>
-        {projects.map((project, index) => (
-          <ProjectCard
-            key={project.title}
-            {...project}
-            side={index % 2 === 0 ? "left" : "right"}
-          />
-        ))}
+        <div className='prog-list'>
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={project.title}
+              {...project}
+              side={index % 2 === 0 ? "left" : "right"}
+            />
+          ))}
+        </div>
+        <Footer/>
       </motion.div>
-      <Footer/>
     </motion.div>
   )
 }

@@ -1,6 +1,12 @@
 import { motion } from "framer-motion";
 import { PiGithubLogoBold } from "react-icons/pi";
 
+
+const fadeInUp = {
+    initial: { opacity: 0, y: 40 },
+    animate: { opacity: 1, y: 0, transition: { duration: 0.8 } },
+};
+
 export const ProjectCard = ({ title, description, image, links = [], tags = [], side = "left" }) => {
     const media = (
         <motion.div className='prog-col'>
@@ -28,7 +34,13 @@ export const ProjectCard = ({ title, description, image, links = [], tags = [], 
     );
 
     return (
-        <motion.div className={`prog-card ${side}`}>
+        <motion.div
+            className={`prog-card ${side}`}
+            variants={fadeInUp}
+            initial="initial"
+            whileInView="animate"
+            viewport={{ once: true, amount: 0.3 }}
+        >
             {side === "left" ? <>{media}{text}</> : <>{text}{media}</>}
         </motion.div>
     );
