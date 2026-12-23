@@ -521,7 +521,7 @@ select:-webkit-autofill {
 
 .backHome {
   padding-top: 5rem;
-  min-height: 100vh;
+  height: auto;
 }
 
 .linkHome {
@@ -529,7 +529,8 @@ select:-webkit-autofill {
 }
 
 .errorh1 {
-  padding-top: 1rem;
+  padding-top: 3rem;
+  margin-bottom: 20rem;
 }
 
 .img404 {
