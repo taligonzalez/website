@@ -31,7 +31,7 @@ export const Navbar = () => {
           whileHover={{scale:1.05}}
           whileTap={{scale: 0.85}}
         >
-            <HashLink to="/#home" className='logo'>
+            <HashLink to="/#top" className='logo'>
               <img src="/tabs/logoimg.png" className="logo-img animate__swing"/>
             </HashLink>
           </motion.div>
