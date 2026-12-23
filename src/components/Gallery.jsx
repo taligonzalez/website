@@ -1,4 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { PiArrowSquareLeftDuotone } from "react-icons/pi";
+import { PiArrowSquareRightDuotone } from "react-icons/pi";
+import { PiXSquareDuotone } from "react-icons/pi";
 import { motion } from "framer-motion";
 
 export const Gallery = ({ items }) => {
@@ -41,13 +44,15 @@ export const Gallery = ({ items }) => {
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
                     >
-                        <img src={item.src} alt={item.title} />
-                        <p>{item.title}</p>
-                        <div className="popup-controls">
-                            <button type="button" onClick={() => step(-1)} aria-label="Previous">‹</button>
-                            <button type="button" onClick={close}>Close</button>
-                            <button type="button" onClick={() => step(1)} aria-label="Next">›</button>
+                        <div className="popup-controls popup-close">
+                            <button className="popup-controls popup-btns" type="button" onClick={close}><PiXSquareDuotone/></button>
                         </div>
+                        <div className="popup-controls art-carousel">
+                            <button className="popup-controls popup-btns" type="button" onClick={() => step(-1)} aria-label="Previous"><PiArrowSquareLeftDuotone/></button>
+                            <img src={item.src} alt={item.title} />
+                            <button className="popup-controls popup-btns" type="button" onClick={() => step(1)} aria-label="Next"><PiArrowSquareRightDuotone/></button>
+                        </div>
+                        <p>{item.title}</p>
                     </motion.div>
                 )}
             </dialog>
