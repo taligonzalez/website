@@ -52,7 +52,8 @@ export const Gallery = ({ items }) => {
                             <img src={item.src} alt={item.title} />
                             <button className="popup-controls popup-btns" type="button" onClick={() => step(1)} aria-label="Next"><PiArrowSquareRightDuotone/></button>
                         </div>
-                        <p>{item.title}</p>
+                        <h3>{item.title}</h3>
+                        <p>{item.desc}</p>
                     </motion.div>
                 )}
             </dialog>
