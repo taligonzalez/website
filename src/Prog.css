@@ -157,3 +157,22 @@
         text-align: center;
     }
 }
+
+@media (max-width: 610px) {
+    .prog-card {
+        width: 80%;
+    }
+    .prog-header {
+        font-size: 2.5rem;
+    }
+    .prog-card img {
+        display: none;
+    }
+    .prog-card-header {
+        font-size: 1rem;
+    }
+
+    .prog-text {
+        font-size: 0.7rem;
+    }
+}
