@@ -47,7 +47,7 @@ const Programming = () => {
           whileInView="animate"
           viewport={{once: true}}
         >
-          Programming
+          PROGRAMMING
         </motion.h1>
 
         <motion.h2 
