@@ -35,3 +35,9 @@ h1.art-header{
 .art-subheading {
     padding-bottom: 1rem;
 }
+
+@media (max-width: 478px) {
+    h1.art-header {
+        font-size: 3rem;
+    }
+}
