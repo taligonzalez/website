@@ -45,11 +45,11 @@ export const Gallery = ({ items }) => {
                         animate={{ opacity: 1, scale: 1 }}
                     >
                         <div className="popup-controls popup-close">
-                            <button className="popup-controls popup-btns" type="button" onClick={close}><PiXSquareDuotone/></button>
+                            <button className="popup-controls popup-btns" aria-label="Close" type="button" onClick={close}><PiXSquareDuotone/></button>
                         </div>
                         <div className="popup-controls art-carousel">
                             <button className="popup-controls popup-btns" type="button" onClick={() => step(-1)} aria-label="Previous"><PiArrowSquareLeftDuotone/></button>
-                            <img src={item.src} alt={item.title} />
+                            <img src={item.src} alt={(item.title)} />
                             <button className="popup-controls popup-btns" type="button" onClick={() => step(1)} aria-label="Next"><PiArrowSquareRightDuotone/></button>
                         </div>
                         <h3>{item.title}</h3>
